@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 344" width="1040" height="344" role="img" aria-labelledby="title desc">
+  <title id="title">Claim &amp; Quill</title>
+  <desc id="desc">An evergreen cover with a marked-up sheet of paper. The subtitle types out “Keep the claim. Cut the filler.”</desc>
+  <defs>
+    <linearGradient id="ink" x1="0" x2="1" y1="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#112923"/>
+      <stop offset="1" stop-color="#2b5145"/>
+    </linearGradient>
+    <pattern id="paper-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#a7bdad" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="typing-window" clipPathUnits="userSpaceOnUse">
+      <rect class="typing" x="68" y="222" width="372" height="30"/>
+    </clipPath>
+    <style>
+      @keyframes type { from { width: 0; } to { width: 372px; } }
+      @media (prefers-reduced-motion: no-preference) {
+        .typing { animation: type 1.65s steps(31, end) .25s both; }
+      }
+    </style>
+  </defs>
+  <rect width="1040" height="344" rx="22" fill="url(#ink)"/>
+  <rect x="552" y="20" width="468" height="304" rx="8" fill="url(#paper-grid)"/>
+  <rect x="20.5" y="20.5" width="999" height="303" rx="8" fill="none" stroke="#96ad9e" stroke-opacity=".46"/>
+  <path d="M20 66h1000M20 279h1000" stroke="#96ad9e" stroke-opacity=".46"/>
+  <g fill="#c4d2bf" font-family="ui-monospace, Menlo, Consolas, monospace">
+    <text x="68" y="49" font-size="13" letter-spacing="3">ACADEMIC WRITING SKILL</text>
+    <text x="68" y="305" font-size="12" letter-spacing="2">DRAFT / REVISE / REVIEW</text>
+    <text x="972" y="305" font-size="12" text-anchor="end" letter-spacing="2">中文 / ENGLISH</text>
+  </g>
+  <text x="62" y="193" fill="#f9f0d9" font-family="Georgia, 'Times New Roman', serif" font-size="88" letter-spacing="-3">Claim <tspan fill="#e8a86d">&amp;</tspan> Quill</text>
+  <g clip-path="url(#typing-window)">
+    <text x="68" y="244" fill="#e8dac0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" textLength="372" lengthAdjust="spacing">Keep the claim. Cut the filler.</text>
+  </g>
+  <g transform="translate(762 89)">
+    <rect x="51" y="5" width="130" height="161" rx="4" transform="rotate(13 116 85)" fill="#203c33" stroke="#a2b5a4" stroke-opacity=".70"/>
+    <g transform="rotate(-8 73 84)">
+      <rect x="7" y="6" width="133" height="166" rx="4" fill="#132c24" opacity=".38"/>
+      <rect width="133" height="166" rx="4" fill="#eee4cb"/>
+      <path d="M25 1v164" stroke="#cb8b69" stroke-opacity=".52"/>
+      <g fill="none" stroke="#788d7b" stroke-linecap="round">
+        <path d="M38 29h71M38 40h52M38 51h62M38 74h71M38 85h66M38 96h48M38 119h71M38 130h55M38 141h38" stroke-width="2"/>
+      </g>
+      <path d="M37 50c17 3 41 4 69-3M35 89c20 3 41 2 72-1M103 89l10-9" fill="none" stroke="#a85435" stroke-linecap="round" stroke-width="2"/>
+      <path d="m8 120 5 5 8-11" fill="none" stroke="#a85435" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+    <path d="M159 131c9-25 30-34 50-31-4 19-19 39-47 42l-13 14m12-14 36-32m-24 21 16 1m-7-11 1-12" fill="none" stroke="#e8a86d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+</svg>
