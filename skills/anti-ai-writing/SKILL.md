@@ -1,11 +1,11 @@
 ---
-name: claim-and-quill
+name: anti-ai-writing
 description: >-
   起草、润色或审阅中英文及其他语言的论文、课程作业、研究报告和分析文本。适用于去 AI 味、删预设辩解、保留作者语气，或整理提纲和证据。
   Draft, revise, or review academic papers, reports, and analytical prose. Use for removing AI-like filler, preserving author voice, matching claims to evidence, or checking bilingual drafts.
 ---
 
-# Claim & Quill · 见笔
+# Anti-AI writing
 
 技能说明和操作规则用中文表述，适用于中文、英文以及用户指定的其他语言。输出语言、拼写规范、标点和引用格式跟随原稿或用户要求。不要把任何一种语言的表面习惯当成普遍规则，重点检查主张、证据、限定、衔接和读者体验。论文改稿时，优先保留作者已经确定的结构、顺序和判断，只改确实影响理解的地方。
 

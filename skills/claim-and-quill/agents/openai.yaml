@@ -1,5 +1,0 @@
-interface:
-  display_name: "Claim & Quill · 见笔"
-  short_description: "起草和润色多语言文本，删去预设辩解，校准证据口径并保留自然衔接"
-  brand_color: "#2C5146"
-  default_prompt: "用 $claim-and-quill 润色这段文字，删去预设辩解和空泛套话，保留有用限定、证据口径与自然衔接。"
