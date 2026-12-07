@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.svg" alt="Anti-AI writing. The example removes 'It is worth noting that' and keeps the one-week pilot and the result of 42 out of 60 teams completing onboarding." width="1040">
+  <img src="assets/cover.svg" alt="Anti-AI writing. The edit removes a claim about reliability. Median review time fell from 10 to 7 minutes in the pilot, and review accuracy was unmeasured." width="1040">
 </p>
 
 <h1 align="center">Anti-AI writing</h1>
@@ -20,13 +20,13 @@ Anti-AI writing is a writing skill for academic papers, research reports, and an
 
 **Before**
 
-> It is worth noting that during the one-week pilot, 42 of 60 teams completed onboarding.
+> The pilot shows that the new workflow makes reviews faster and more reliable. Median review time fell from 10 to 7 minutes. We did not measure review accuracy.
 
 **After**
 
-> During the one-week pilot, 42 of 60 teams completed onboarding.
+> Median review time fell from 10 to 7 minutes in the pilot. We did not measure review accuracy.
 
-This example uses fictional pilot data. The edit cuts the opening phrase and keeps the time frame and both numbers.
+This example uses fictional pilot data. The edit leads with the measured change, drops the claim about reliability, and keeps the limit on what the pilot measured.
 
 ## What you can ask it to do
 
